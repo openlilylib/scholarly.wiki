@@ -1,0 +1,1 @@
+ScholarLY is one of LilyPond's suggested projects for the [Google Summer of Code](https://developers.google.com/open-source/gsoc/) 2016. This document outlines the current state of the library and the necessary and optional parts of such a GSoC application.
